@@ -395,7 +395,7 @@ ul {
     text-align: center;
 }
 
-.container, .content1, .featured, .reason, .link-container  {
+.container, .content1, .featured, .reason, .link-container, footer  {
     display: block;
     padding: 2em 2em;
 }
@@ -417,9 +417,8 @@ ul {
     display: block;
 }
 
-.footer, footer {
+.footer {
     display: block;
-    padding: 2em 2em;
 }
 
 .footer p {
@@ -432,4 +431,5 @@ ul {
     margin-bottom: 1.5em;
 }
 }
+
 
