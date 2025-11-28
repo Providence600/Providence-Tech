@@ -6,7 +6,7 @@
 }
 
 header {
-    background: #B0C4DE;
+    background: #7B68EE;
     text-shadow: unset ;
     color: #F5F5F5;
     display: flex;
@@ -301,7 +301,7 @@ button {
 }
 
 footer {
-    background: #B0C4DE;
+    background: #132257;
     padding: 2em 8em;
     color: white;
 }
@@ -311,7 +311,11 @@ footer {
     grid-template-columns: repeat(2, 1fr);
     gap: 10em;  
     padding: 2em 8em;  
-    background: #B0C4DE;
+    background: #132257;
+}
+
+.footer p {
+    color: #aaa;
 }
 
 .link-container {
@@ -335,7 +339,7 @@ footer {
     font-size: 1.8em;
     font-weight: 500;
     margin-bottom: 1em;
-    color: #132257;
+    color: #f7f7f7;
 }
 
 .link-box p {
@@ -349,6 +353,7 @@ ul a {
     color: #000;
     font-weight: 500;
     font-size: medium;
+    text-align: center;
 }
 
 a:hover, i:hover {
@@ -358,8 +363,10 @@ legend {
     margin-bottom: 0.8em;
     font-size: 1.8em;
     font-weight: 500;
-    color: #132257;
+    color: #aaa;
+    text-align: center;
 }
+
 
 @media screen and (max-width: 576px) {
 header {
@@ -410,20 +417,19 @@ ul {
     display: block;
 }
 
-.footer {
+.footer, footer {
     display: block;
-    
+    padding: 2em 2em;
 }
 
 .footer p {
     margin-bottom: 0.6em;
     font-size: medium;
     font-weight: 500;
+    color:#aaa;
 }
 .link-box {
     margin-bottom: 1.5em;
 }
-
-
-
 }
+
